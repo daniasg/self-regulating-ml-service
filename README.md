@@ -80,7 +80,7 @@ gracefully — a system that recognizes the edges of its own competence.
 This project operationalizes ideas from my independent research paper,
 *Self-Regulating Cognitive Architecture (SRCA)*, which argues that a key property
 of robust systems is the ability to monitor and regulate their own internal
-states. [Link to preprint — to be added]
+states. [(https://philpapers.org/rec/ASGSCA)]
 
 ---
 **Author:** Danial Asgari · [GitHub](https://github.com/daniasg) · [Website](https://danialasgari.com)
